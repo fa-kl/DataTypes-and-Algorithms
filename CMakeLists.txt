@@ -29,6 +29,9 @@ include(ClangTidy)
 add_subdirectory(typ)
 # Algorithms
 
+# Tests
+add_subdirectory(test)
+
 
 ### Main Executable ###
 add_executable(Main main.cpp)
