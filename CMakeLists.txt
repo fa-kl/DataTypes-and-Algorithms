@@ -26,7 +26,7 @@ include(ClangTidy)
 
 ### Libraries ###
 # Data types
-add_subdirectory(typ)
+add_subdirectory(datatypes)
 # Algorithms
 
 # Tests
@@ -35,4 +35,4 @@ add_subdirectory(test)
 
 ### Main Executable ###
 add_executable(Main main.cpp)
-target_link_libraries(Main PRIVATE typ)
+target_link_libraries(Main PRIVATE datatypes)
